@@ -1,0 +1,5 @@
+# Codex UI metadata; runtime workflow instructions live in SKILL.md.
+interface:
+  display_name: "实习与项目深度复盘"
+  short_description: "把真实经历转化为可核验的简历、项目复盘与完整面试材料"
+  default_prompt: "使用 $internship-project-retrospective 深度复盘我的实习或项目，并生成简历条目、面试故事卡和追问训练。"
