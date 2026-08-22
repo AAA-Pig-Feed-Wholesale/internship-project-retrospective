@@ -1,0 +1,10 @@
+# 回归评估配置：本地使用，不随仓库分发
+evals/
+
+# Skill 运行时生成的交付物
+outputs/
+
+# 系统杂项
+.DS_Store
+Thumbs.db
+desktop.ini
